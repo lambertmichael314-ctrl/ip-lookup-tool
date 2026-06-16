@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intel Tool // IP Geolocation</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="intel-container">
+        <header>
+            <div class="logo">🌐 IP_INTEL</div>
+            <h1>Geolocation Toolkit</h1>
+        </header>
+
+        <section class="search-box">
+            <input type="text" id="target-input" placeholder="Enter IP Address or Domain (e.g. 8.8.8.8)">
+            <button id="lookup-btn">RUN TRACE</button>
+        </section>
+
+        <div id="result-display" class="hidden">
+            <div class="data-grid">
+                <div class="data-card">
+                    <label>LOCATION</label>
+                    <p id="res-location">---</p>
+                </div>
+                <div class="data-card">
+                    <label>COORDINATES</label>
+                    <p id="res-coords">---</p>
+                </div>
+                <div class="data-card">
+                    <label>NETWORK / ISP</label>
+                    <p id="res-isp">---</p>
+                </div>
+                <div class="data-card">
+                    <label>ORGANIZATION</label>
+                    <p id="res-org">---</p>
+                </div>
+                <div class="data-card">
+                    <label>TIMEZONE</label>
+                    <p id="res-tz">---</p>
+                </div>
+                <div class="data-card">
+                    <label>IP QUERY</label>
+                    <p id="res-query">---</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="error-msg" class="error hidden"></div>
+
+        <footer>
+            <p>INTEL_STATION v{{ version }} | Data via IP-API</p>
+        </footer>
+    </div>
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
